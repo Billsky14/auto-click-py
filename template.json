@@ -1,0 +1,66 @@
+{
+  "loop_delay": 2.9,
+  "repeat": "\u221e",
+  "jitter": 4,
+  "delay_random": true,
+  "delay_min": 0.1,
+  "delay_max": 0.5,
+  "steps": [
+    {
+      "x": 951,
+      "y": 977,
+      "delay": 0.5,
+      "button": "left",
+      "description": "init/oke button"
+    },
+    {
+      "x": 125,
+      "y": 1015,
+      "delay": 0.5,
+      "button": "left",
+      "description": "attack button"
+    },
+    {
+      "x": 315,
+      "y": 876,
+      "delay": 0.5,
+      "button": "left",
+      "description": "cari lawan"
+    },
+    {
+      "x": 1651,
+      "y": 1033,
+      "delay": 0.5,
+      "button": "left",
+      "description": "serang"
+    },
+    {
+      "x": 354,
+      "y": 1047,
+      "delay": 5.0,
+      "button": "left",
+      "description": "pilih unit"
+    },
+    {
+      "x": 135,
+      "y": 917,
+      "delay": 40.0,
+      "button": "left",
+      "description": "end battle"
+    },
+    {
+      "x": 1116,
+      "y": 765,
+      "delay": 0.5,
+      "button": "left",
+      "description": "tombol oke"
+    },
+    {
+      "x": 919,
+      "y": 1011,
+      "delay": 0.5,
+      "button": "left",
+      "description": "Ke beranda"
+    }
+  ]
+}
